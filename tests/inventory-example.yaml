@@ -1,0 +1,16 @@
+production:
+    web01.example.com:
+    web02.example.com:
+    mail01.example.com:
+    mail02.example.com:
+    dns01.example.com:
+    dns02.example.com:
+
+
+development:
+    web01.dev.example.com:
+        ansible_host: 10.0.0.10
+    mail01.dev.example.com:
+        ansible_host: 10.0.0.11
+    dns01.dev.example.com:
+        ansible_host: 10.0.0.12
